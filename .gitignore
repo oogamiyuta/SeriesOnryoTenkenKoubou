@@ -1,0 +1,9 @@
+bin/
+obj/
+selftest-output/
+*.log
+.vs/
+build-and-test.ps1
+build-log.txt
+do-git.ps1
+git-log.txt

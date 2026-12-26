@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>SeriesOnryoTenkenKoubou</RootNamespace>
+    <AssemblyName>SeriesOnryoTenkenKoubou</AssemblyName>
+    <StartupObject>SeriesOnryoTenkenKoubou.Program</StartupObject>
+    <Version>1.0.0</Version>
+    <Product>シリーズ音量そろえ点検工房 (無料版)</Product>
+    <Description>シリーズ動画フォルダ内の mp4/mkv を ffmpeg loudnorm で一括測定し、統合LUFS・トゥルーピーク・-14 LUFS目安判定・シリーズ中央値との外れ値警告を一覧とCSVで示す配信者用ツール。測定のみで書き換えはしない。</Description>
+    <OptionStrict>On</OptionStrict>
+    <OptionExplicit>On</OptionExplicit>
+    <MyType>Empty</MyType>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+</Project>
